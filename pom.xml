@@ -3,7 +3,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>org.nhind</groupId>
 	<artifactId>config-model</artifactId>
-	<version>9.1.0-SNAPSHOT</version>
+	<version>9.0.2-SNAPSHOT</version>
 	<packaging>jar</packaging>
 	<name>NHIN Direct Java RI - Configuration Service Data Model</name>
     <description>NHIN Direct Java RI Configurstion Service Data Model</description>
@@ -16,7 +16,7 @@
       <dnsjava.version>3.6.3</dnsjava.version>
       <commons-io.version>2.21.0</commons-io.version>
       <commons-collections4.version>4.5.0</commons-collections4.version>      
-      <bcprov-jdk18on.version>1.83</bcprov-jdk18on.version>
+      <bcprov-jdk18on.version>1.87</bcprov-jdk18on.version>
    </properties>
    <parent>
 	   <groupId>org.springframework.boot</groupId>
@@ -44,7 +44,7 @@
 		<dependency>
 			<groupId>org.nhind</groupId>
 			<artifactId>direct-policy</artifactId>
-			<version>9.1.0-SNAPSHOT</version>
+			<version>9.0.2-SNAPSHOT</version>
 		</dependency>	
 	    <dependency>
 	    	<groupId>commons-io</groupId>
